@@ -8,4 +8,6 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="border_input">#EE2EEE</color>
+    <color name="background_color_btn">#89B944</color>
+    <color name="text_color_btn">#880202</color>
 </resources>
