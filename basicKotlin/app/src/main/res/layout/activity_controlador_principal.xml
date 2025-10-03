@@ -19,4 +19,13 @@
       app:layout_constraintTop_toTopOf="parent"
       app:layout_constraintBottom_toBottomOf="parent"
       />
+
+  <Button
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="ICM Calculator"
+      app:layout_constraintTop_toTopOf="parent"
+      android:layout_marginHorizontal="40dp"
+      android:background="@color/border_input"
+      />
 </androidx.constraintlayout.widget.ConstraintLayout>
